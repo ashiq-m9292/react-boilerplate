@@ -1,0 +1,11 @@
+import { useSelector } from 'react-redux';
+import { Navigate, Outlet } from 'react-router-dom';
+import { LinearProgress } from '@mui/material';
+import { ROUTESNAME } from './RoutesName';
+
+const PublicRoute = () => {
+    const { loading, isAuthenticated } = useSelector((state: any) => state.USER);
+    return loading ? <LinearProgress /> : isAuthenticated ? <Navigate to={ROUTESNAME.HOME} replace /> : <Outlet />
+}
+
+export default PublicRoute;
