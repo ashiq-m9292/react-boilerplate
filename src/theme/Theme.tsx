@@ -1,52 +1,36 @@
-import { createTheme } from "@mui/material/styles";
-import { COLORS } from "./Colors";
+import { createTheme } from '@mui/material/styles';
 
-const theme = createTheme({
+
+export const lightTheme = createTheme({
     palette: {
         mode: "light",
-
         primary: {
-            main: COLORS.PRIMARY,
+            main: "#1976d2",
         },
-
-        secondary: {
-            main: COLORS.SECONDARY,
-        },
-
-        success: {
-            main: COLORS.SUCCESS,
-        },
-
-        error: {
-            main: COLORS.ERROR,
-        },
-
-        warning: {
-            main: COLORS.WARNING,
-        },
-
-        info: {
-            main: COLORS.INFO,
-        },
-
         background: {
-            default: COLORS.BACKGROUND,
-            paper: COLORS.PAPER,
+            default: "#f5f5f5",
+            paper: "#ffffff"
         },
-
         text: {
-            primary: COLORS.TEXT_PRIMARY,
-            secondary: COLORS.TEXT_SECONDARY,
+            primary: "#222222",
+            secondary: "#666666"
         },
-    },
-
-    typography: {
-        fontFamily: "Roboto, sans-serif",
-    },
-
-    shape: {
-        borderRadius: 10,
     },
 });
 
-export default theme;
+export const darkTheme = createTheme({
+    palette: {
+        mode: "dark",
+        primary: {
+            main: "#90caf9",
+        },
+        background: {
+            default: "#121212",
+            paper: "#1e1e1e",
+        },
+        text: {
+            primary: "#ffffff",
+            secondary: "#bddbdb",
+        },
+    },
+});

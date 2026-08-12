@@ -1,5 +1,5 @@
 import React from 'react';
-import { useDispatch } from "react-redux";
+import { useDispatch, } from "react-redux";
 import AppRoutes from "./routes/AppRoutes";
 import { loadUser } from './redux/action/UserAction';
 
@@ -8,7 +8,7 @@ const App = () => {
 
   React.useEffect(() => {
     dispatch(loadUser() as any);
-  }, []);
+  }, [dispatch]);
 
   return (
     <AppRoutes />

@@ -22,7 +22,6 @@ const Login = () => {
       if (res.success) {
         setEmail('');
         setPassword('');
-        // navigate('/');
       }
     } catch (error: any) {
       toast.error( error.message || 'Login failed');

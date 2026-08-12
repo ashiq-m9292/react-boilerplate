@@ -1,3 +1,6 @@
+const BASE_URL = import.meta.env.VITE_BASE_URL;
+import { toast } from 'react-hot-toast';
+import { api } from '../../utills/Api';
 import {
     USER_LOGIN_REQUEST,
     USER_LOGIN_SUCCESS,
@@ -10,11 +13,9 @@ import {
     USER_LOGOUT_FAIL,
     USER_PROFILE_REQUEST,
     USER_PROFILE_SUCCESS,
-    USER_PROFILE_FAIL
+    USER_PROFILE_FAIL,
 } from '../Constant';
-const BASE_URL = import.meta.env.VITE_BASE_URL;
-import { toast } from 'react-hot-toast';
-import { api } from '../../utills/Api';
+
 
 // User Login
 export const userLogin = (email: string, password: string) => async (dispatch: any) => {
@@ -86,6 +87,5 @@ export const loadUser = () => async (dispatch: any) => {
         return { success: false }
     }
 };
-
 
 

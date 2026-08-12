@@ -10,7 +10,7 @@ import {
     USER_LOGOUT_FAIL,
     USER_PROFILE_REQUEST,
     USER_PROFILE_SUCCESS,
-    USER_PROFILE_FAIL
+    USER_PROFILE_FAIL,
 } from '../Constant';
 
 
@@ -19,7 +19,8 @@ const initialState = {
     loading: false,
     user: null,
     isAuthenticated: false,
-    error: null
+    isDark: false,
+    error: null,
 };
 
 const userReducer = (state = initialState, action: any) => {
